@@ -1,0 +1,97 @@
+{
+    "dataset": "event_budaya_bersih.csv",
+    "jumlah_baris_awal": 150,
+    "jumlah_kolom_awal": 10,
+    "transformasi": [
+        {
+            "nama": "Standardisasi kategori",
+            "kolom": [
+                "jenis_tiket",
+                "asal_pengunjung"
+            ],
+            "hasil": "Kategori dengan penulisan berbeda diseragamkan."
+        },
+        {
+            "nama": "Transformasi tanggal",
+            "kolom": [
+                "tanggal_event"
+            ],
+            "hasil": "Tanggal dikonversi menjadi format datetime."
+        },
+        {
+            "nama": "Fitur waktu",
+            "kolom": [
+                "tahun",
+                "bulan",
+                "nama_bulan",
+                "hari",
+                "nama_hari",
+                "kuartal",
+                "akhir_pekan"
+            ],
+            "hasil": "Informasi waktu diturunkan dari tanggal event."
+        },
+        {
+            "nama": "Pembersihan teks",
+            "kolom": [
+                "komentar"
+            ],
+            "hasil": "Teks diubah menjadi huruf kecil dan karakter khusus dihapus."
+        },
+        {
+            "nama": "Jumlah kata",
+            "kolom": [
+                "komentar_bersih"
+            ],
+            "hasil": "Jumlah kata setiap komentar dihitung."
+        },
+        {
+            "nama": "Feature engineering pendapatan",
+            "kolom": [
+                "total_pendapatan",
+                "pendapatan_per_menit"
+            ],
+            "hasil": "Fitur pendapatan dihitung berdasarkan jumlah tiket, harga, dan durasi."
+        },
+        {
+            "nama": "Kategori kunjungan",
+            "kolom": [
+                "jumlah_tiket"
+            ],
+            "hasil": "Jumlah tiket dikelompokkan menjadi lima kategori."
+        },
+        {
+            "nama": "Wide ke Long",
+            "hasil": "Data numerik diubah menjadi format long menggunakan pd.melt()."
+        },
+        {
+            "nama": "Long ke Wide",
+            "hasil": "Data long dikembalikan ke format wide menggunakan pivot()."
+        },
+        {
+            "nama": "Min-Max Scaling",
+            "kolom": [
+                "jumlah_tiket",
+                "harga_satuan",
+                "durasi_menit",
+                "total_pendapatan"
+            ],
+            "hasil": "Nilai dinormalisasi ke rentang 0 sampai 1."
+        },
+        {
+            "nama": "Standard Scaling",
+            "kolom": [
+                "jumlah_tiket",
+                "harga_satuan",
+                "durasi_menit",
+                "total_pendapatan"
+            ],
+            "hasil": "Nilai distandardisasi berdasarkan rata-rata dan standar deviasi."
+        }
+    ],
+    "output": {
+        "event_transformed.csv": "Data utama hasil transformasi.",
+        "event_long.csv": "Data hasil transformasi Wide ke Long.",
+        "event_wide.csv": "Data hasil transformasi Long ke Wide."
+    }
+}

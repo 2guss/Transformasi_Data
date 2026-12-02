@@ -1,0 +1,451 @@
+id_tiket,tanggal_event,nama_event,kabupaten,variabel,nilai
+TK1000,2026-08-01,Festival Seni Badung,Badung,jumlah_tiket,8
+TK1001,2026-04-02,Festival Layang-Layang,Denpasar,jumlah_tiket,2
+TK1002,2026-03-05,Ubud Writers Festival,Gianyar,jumlah_tiket,2
+TK1003,2026-06-24,Pesta Kesenian Bali,Denpasar,jumlah_tiket,8
+TK1004,2026-05-05,Pesta Kesenian Bali,Denpasar,jumlah_tiket,2
+TK1005,2026-05-24,Festival Seni Badung,Badung,jumlah_tiket,3
+TK1006,2026-03-15,Ubud Writers Festival,Gianyar,jumlah_tiket,7
+TK1007,2026-05-06,Pesta Kesenian Bali,Denpasar,jumlah_tiket,2
+TK1008,2026-06-24,Pesta Kesenian Bali,Denpasar,jumlah_tiket,7
+TK1009,2026-05-03,Ubud Writers Festival,Gianyar,jumlah_tiket,6
+TK1010,2026-07-28,Festival Seni Badung,Badung,jumlah_tiket,2
+TK1011,2026-07-21,Ubud Writers Festival,Gianyar,jumlah_tiket,1
+TK1012,2026-07-05,Pesta Kesenian Bali,Denpasar,jumlah_tiket,2
+TK1013,2026-08-10,Festival Layang-Layang,Denpasar,jumlah_tiket,5
+TK1014,2026-07-08,Pesta Kesenian Bali,Denpasar,jumlah_tiket,8
+TK1015,2026-04-01,Sanur Village Festival,Denpasar,jumlah_tiket,4
+TK1016,2026-08-02,Pesta Kesenian Bali,Denpasar,jumlah_tiket,2
+TK1017,2026-06-26,Pesta Kesenian Bali,Denpasar,jumlah_tiket,1
+TK1018,2026-03-18,Ubud Writers Festival,Gianyar,jumlah_tiket,2
+TK1019,2026-04-23,Pesta Kesenian Bali,Denpasar,jumlah_tiket,4
+TK1020,2026-03-30,Festival Seni Badung,Badung,jumlah_tiket,4
+TK1021,2026-08-22,Festival Layang-Layang,Denpasar,jumlah_tiket,3
+TK1022,2026-07-10,Festival Seni Badung,Badung,jumlah_tiket,5
+TK1023,2026-08-13,Sanur Village Festival,Denpasar,jumlah_tiket,2
+TK1024,2026-04-20,Sanur Village Festival,Denpasar,jumlah_tiket,3
+TK1025,2026-06-23,Festival Layang-Layang,Denpasar,jumlah_tiket,8
+TK1026,2026-06-17,Sanur Village Festival,Denpasar,jumlah_tiket,5
+TK1027,2026-07-14,Sanur Village Festival,Denpasar,jumlah_tiket,5
+TK1028,2026-03-22,Sanur Village Festival,Denpasar,jumlah_tiket,5
+TK1029,2026-06-01,Festival Seni Badung,Badung,jumlah_tiket,2
+TK1030,2026-06-25,Ubud Writers Festival,Gianyar,jumlah_tiket,5
+TK1031,2026-07-27,Festival Seni Badung,Badung,jumlah_tiket,7
+TK1032,2026-06-27,Pesta Kesenian Bali,Denpasar,jumlah_tiket,1
+TK1033,2026-05-20,Pesta Kesenian Bali,Denpasar,jumlah_tiket,3
+TK1034,2026-05-22,Ubud Writers Festival,Gianyar,jumlah_tiket,3
+TK1035,2026-04-30,Festival Seni Badung,Badung,jumlah_tiket,5
+TK1036,2026-03-29,Ubud Writers Festival,Gianyar,jumlah_tiket,8
+TK1037,2026-04-20,Festival Layang-Layang,Denpasar,jumlah_tiket,4
+TK1038,2026-03-27,Sanur Village Festival,Denpasar,jumlah_tiket,1
+TK1039,2026-04-10,Festival Layang-Layang,Denpasar,jumlah_tiket,6
+TK1040,2026-08-01,Pesta Kesenian Bali,Denpasar,jumlah_tiket,3
+TK1041,2026-06-03,Festival Layang-Layang,Denpasar,jumlah_tiket,6
+TK1042,2026-03-17,Pesta Kesenian Bali,Denpasar,jumlah_tiket,2
+TK1043,2026-05-17,Sanur Village Festival,Denpasar,jumlah_tiket,3
+TK1044,2026-04-18,Festival Layang-Layang,Denpasar,jumlah_tiket,4
+TK1045,2026-06-28,Festival Seni Badung,Badung,jumlah_tiket,7
+TK1046,2026-07-28,Festival Seni Badung,Badung,jumlah_tiket,5
+TK1047,2026-03-03,Ubud Writers Festival,Gianyar,jumlah_tiket,5
+TK1048,2026-05-23,Festival Layang-Layang,Denpasar,jumlah_tiket,6
+TK1049,2026-05-20,Sanur Village Festival,Denpasar,jumlah_tiket,5
+TK1050,2026-08-26,Festival Layang-Layang,Denpasar,jumlah_tiket,8
+TK1051,2026-05-05,Festival Seni Badung,Badung,jumlah_tiket,2
+TK1052,2026-03-30,Sanur Village Festival,Denpasar,jumlah_tiket,6
+TK1053,2026-04-05,Pesta Kesenian Bali,Denpasar,jumlah_tiket,3
+TK1054,2026-05-25,Festival Layang-Layang,Denpasar,jumlah_tiket,5
+TK1055,2026-06-16,Festival Layang-Layang,Denpasar,jumlah_tiket,4
+TK1056,2026-04-28,Pesta Kesenian Bali,Denpasar,jumlah_tiket,8
+TK1057,2026-05-18,Sanur Village Festival,Denpasar,jumlah_tiket,1
+TK1058,2026-06-28,Pesta Kesenian Bali,Denpasar,jumlah_tiket,5
+TK1059,2026-04-23,Festival Layang-Layang,Denpasar,jumlah_tiket,1
+TK1060,2026-08-21,Ubud Writers Festival,Gianyar,jumlah_tiket,3
+TK1061,2026-04-07,Pesta Kesenian Bali,Denpasar,jumlah_tiket,6
+TK1062,2026-08-16,Ubud Writers Festival,Gianyar,jumlah_tiket,2
+TK1063,2026-08-05,Festival Layang-Layang,Denpasar,jumlah_tiket,3
+TK1064,2026-08-20,Sanur Village Festival,Denpasar,jumlah_tiket,6
+TK1065,2026-07-22,Festival Seni Badung,Badung,jumlah_tiket,6
+TK1066,2026-06-04,Ubud Writers Festival,Gianyar,jumlah_tiket,6
+TK1067,2026-06-18,Festival Layang-Layang,Denpasar,jumlah_tiket,1
+TK1068,2026-04-07,Festival Seni Badung,Badung,jumlah_tiket,3
+TK1069,2026-05-02,Ubud Writers Festival,Gianyar,jumlah_tiket,6
+TK1070,2026-05-23,Pesta Kesenian Bali,Denpasar,jumlah_tiket,7
+TK1071,2026-08-18,Festival Layang-Layang,Denpasar,jumlah_tiket,2
+TK1072,2026-07-22,Festival Layang-Layang,Denpasar,jumlah_tiket,4
+TK1073,2026-06-10,Ubud Writers Festival,Gianyar,jumlah_tiket,7
+TK1074,2026-06-16,Sanur Village Festival,Denpasar,jumlah_tiket,1
+TK1075,2026-05-17,Festival Layang-Layang,Denpasar,jumlah_tiket,8
+TK1076,2026-05-15,Festival Seni Badung,Badung,jumlah_tiket,4
+TK1077,2026-08-10,Pesta Kesenian Bali,Denpasar,jumlah_tiket,6
+TK1078,2026-03-01,Sanur Village Festival,Denpasar,jumlah_tiket,4
+TK1079,2026-04-27,Ubud Writers Festival,Gianyar,jumlah_tiket,4
+TK1080,2026-05-13,Ubud Writers Festival,Gianyar,jumlah_tiket,4
+TK1081,2026-07-04,Pesta Kesenian Bali,Denpasar,jumlah_tiket,1
+TK1082,2026-05-14,Sanur Village Festival,Denpasar,jumlah_tiket,8
+TK1083,2026-04-26,Pesta Kesenian Bali,Denpasar,jumlah_tiket,7
+TK1084,2026-03-15,Festival Seni Badung,Badung,jumlah_tiket,8
+TK1085,2026-04-17,Sanur Village Festival,Denpasar,jumlah_tiket,5
+TK1086,2026-03-20,Sanur Village Festival,Denpasar,jumlah_tiket,8
+TK1087,2026-07-05,Ubud Writers Festival,Gianyar,jumlah_tiket,1
+TK1088,2026-05-17,Festival Seni Badung,Badung,jumlah_tiket,3
+TK1089,2026-04-11,Sanur Village Festival,Denpasar,jumlah_tiket,5
+TK1090,2026-06-06,Festival Seni Badung,Badung,jumlah_tiket,4
+TK1091,2026-05-28,Festival Layang-Layang,Denpasar,jumlah_tiket,1
+TK1092,2026-05-25,Festival Seni Badung,Badung,jumlah_tiket,1
+TK1093,2026-06-13,Festival Seni Badung,Badung,jumlah_tiket,4
+TK1094,2026-06-21,Festival Layang-Layang,Denpasar,jumlah_tiket,7
+TK1095,2026-04-04,Ubud Writers Festival,Gianyar,jumlah_tiket,5
+TK1096,2026-03-28,Festival Layang-Layang,Denpasar,jumlah_tiket,3
+TK1097,2026-07-10,Ubud Writers Festival,Gianyar,jumlah_tiket,7
+TK1098,2026-08-23,Festival Seni Badung,Badung,jumlah_tiket,8
+TK1099,2026-06-07,Ubud Writers Festival,Gianyar,jumlah_tiket,3
+TK1100,2026-05-21,Pesta Kesenian Bali,Denpasar,jumlah_tiket,8
+TK1101,2026-06-20,Pesta Kesenian Bali,Denpasar,jumlah_tiket,2
+TK1102,2026-03-07,Sanur Village Festival,Denpasar,jumlah_tiket,5
+TK1103,2026-05-06,Festival Layang-Layang,Denpasar,jumlah_tiket,3
+TK1104,2026-05-04,Ubud Writers Festival,Gianyar,jumlah_tiket,6
+TK1105,2026-05-15,Festival Seni Badung,Badung,jumlah_tiket,1
+TK1106,2026-07-12,Ubud Writers Festival,Gianyar,jumlah_tiket,1
+TK1107,2026-05-29,Sanur Village Festival,Denpasar,jumlah_tiket,8
+TK1108,2026-08-02,Ubud Writers Festival,Gianyar,jumlah_tiket,2
+TK1109,2026-05-24,Sanur Village Festival,Denpasar,jumlah_tiket,8
+TK1110,2026-03-07,Pesta Kesenian Bali,Denpasar,jumlah_tiket,6
+TK1111,2026-06-30,Festival Seni Badung,Badung,jumlah_tiket,5
+TK1112,2026-07-22,Festival Seni Badung,Badung,jumlah_tiket,6
+TK1113,2026-06-12,Festival Layang-Layang,Denpasar,jumlah_tiket,1
+TK1114,2026-08-16,Sanur Village Festival,Denpasar,jumlah_tiket,1
+TK1115,2026-05-14,Festival Layang-Layang,Denpasar,jumlah_tiket,1
+TK1116,2026-07-22,Sanur Village Festival,Denpasar,jumlah_tiket,1
+TK1117,2026-03-01,Festival Seni Badung,Badung,jumlah_tiket,8
+TK1118,2026-03-08,Pesta Kesenian Bali,Denpasar,jumlah_tiket,4
+TK1119,2026-07-21,Ubud Writers Festival,Gianyar,jumlah_tiket,1
+TK1120,2026-08-05,Sanur Village Festival,Denpasar,jumlah_tiket,3
+TK1121,2026-06-02,Festival Layang-Layang,Denpasar,jumlah_tiket,2
+TK1122,2026-07-14,Festival Layang-Layang,Denpasar,jumlah_tiket,8
+TK1123,2026-04-28,Festival Layang-Layang,Denpasar,jumlah_tiket,7
+TK1124,2026-07-09,Festival Seni Badung,Badung,jumlah_tiket,1
+TK1125,2026-05-29,Festival Seni Badung,Badung,jumlah_tiket,3
+TK1126,2026-04-24,Festival Seni Badung,Badung,jumlah_tiket,6
+TK1127,2026-03-17,Ubud Writers Festival,Gianyar,jumlah_tiket,4
+TK1128,2026-04-01,Festival Layang-Layang,Denpasar,jumlah_tiket,2
+TK1129,2026-08-10,Festival Layang-Layang,Denpasar,jumlah_tiket,4
+TK1130,2026-05-19,Festival Layang-Layang,Denpasar,jumlah_tiket,4
+TK1131,2026-08-26,Festival Layang-Layang,Denpasar,jumlah_tiket,6
+TK1132,2026-05-03,Sanur Village Festival,Denpasar,jumlah_tiket,5
+TK1133,2026-03-11,Sanur Village Festival,Denpasar,jumlah_tiket,4
+TK1134,2026-04-16,Pesta Kesenian Bali,Denpasar,jumlah_tiket,5
+TK1135,2026-05-04,Pesta Kesenian Bali,Denpasar,jumlah_tiket,7
+TK1136,2026-07-05,Pesta Kesenian Bali,Denpasar,jumlah_tiket,1
+TK1137,2026-07-10,Ubud Writers Festival,Gianyar,jumlah_tiket,4
+TK1138,2026-07-11,Ubud Writers Festival,Gianyar,jumlah_tiket,7
+TK1139,2026-04-26,Festival Seni Badung,Badung,jumlah_tiket,3
+TK1140,2026-05-08,Ubud Writers Festival,Gianyar,jumlah_tiket,7
+TK1141,2026-06-11,Ubud Writers Festival,Gianyar,jumlah_tiket,2
+TK1142,2026-06-18,Pesta Kesenian Bali,Denpasar,jumlah_tiket,1
+TK1143,2026-05-14,Pesta Kesenian Bali,Denpasar,jumlah_tiket,7
+TK1144,2026-04-04,Festival Layang-Layang,Denpasar,jumlah_tiket,7
+TK1145,2026-07-18,Ubud Writers Festival,Gianyar,jumlah_tiket,2
+TK1146,2026-06-02,Festival Layang-Layang,Denpasar,jumlah_tiket,8
+TK1147,2026-08-20,Pesta Kesenian Bali,Denpasar,jumlah_tiket,5
+TK1148,2026-08-18,Festival Layang-Layang,Denpasar,jumlah_tiket,1
+TK1149,2026-08-07,Ubud Writers Festival,Gianyar,jumlah_tiket,5
+TK1000,2026-08-01,Festival Seni Badung,Badung,harga_satuan,75000
+TK1001,2026-04-02,Festival Layang-Layang,Denpasar,harga_satuan,250000
+TK1002,2026-03-05,Ubud Writers Festival,Gianyar,harga_satuan,75000
+TK1003,2026-06-24,Pesta Kesenian Bali,Denpasar,harga_satuan,50000
+TK1004,2026-05-05,Pesta Kesenian Bali,Denpasar,harga_satuan,250000
+TK1005,2026-05-24,Festival Seni Badung,Badung,harga_satuan,50000
+TK1006,2026-03-15,Ubud Writers Festival,Gianyar,harga_satuan,75000
+TK1007,2026-05-06,Pesta Kesenian Bali,Denpasar,harga_satuan,150000
+TK1008,2026-06-24,Pesta Kesenian Bali,Denpasar,harga_satuan,75000
+TK1009,2026-05-03,Ubud Writers Festival,Gianyar,harga_satuan,75000
+TK1010,2026-07-28,Festival Seni Badung,Badung,harga_satuan,75000
+TK1011,2026-07-21,Ubud Writers Festival,Gianyar,harga_satuan,50000
+TK1012,2026-07-05,Pesta Kesenian Bali,Denpasar,harga_satuan,150000
+TK1013,2026-08-10,Festival Layang-Layang,Denpasar,harga_satuan,250000
+TK1014,2026-07-08,Pesta Kesenian Bali,Denpasar,harga_satuan,250000
+TK1015,2026-04-01,Sanur Village Festival,Denpasar,harga_satuan,150000
+TK1016,2026-08-02,Pesta Kesenian Bali,Denpasar,harga_satuan,150000
+TK1017,2026-06-26,Pesta Kesenian Bali,Denpasar,harga_satuan,50000
+TK1018,2026-03-18,Ubud Writers Festival,Gianyar,harga_satuan,250000
+TK1019,2026-04-23,Pesta Kesenian Bali,Denpasar,harga_satuan,50000
+TK1020,2026-03-30,Festival Seni Badung,Badung,harga_satuan,150000
+TK1021,2026-08-22,Festival Layang-Layang,Denpasar,harga_satuan,250000
+TK1022,2026-07-10,Festival Seni Badung,Badung,harga_satuan,75000
+TK1023,2026-08-13,Sanur Village Festival,Denpasar,harga_satuan,150000
+TK1024,2026-04-20,Sanur Village Festival,Denpasar,harga_satuan,250000
+TK1025,2026-06-23,Festival Layang-Layang,Denpasar,harga_satuan,250000
+TK1026,2026-06-17,Sanur Village Festival,Denpasar,harga_satuan,50000
+TK1027,2026-07-14,Sanur Village Festival,Denpasar,harga_satuan,150000
+TK1028,2026-03-22,Sanur Village Festival,Denpasar,harga_satuan,75000
+TK1029,2026-06-01,Festival Seni Badung,Badung,harga_satuan,50000
+TK1030,2026-06-25,Ubud Writers Festival,Gianyar,harga_satuan,250000
+TK1031,2026-07-27,Festival Seni Badung,Badung,harga_satuan,50000
+TK1032,2026-06-27,Pesta Kesenian Bali,Denpasar,harga_satuan,75000
+TK1033,2026-05-20,Pesta Kesenian Bali,Denpasar,harga_satuan,75000
+TK1034,2026-05-22,Ubud Writers Festival,Gianyar,harga_satuan,50000
+TK1035,2026-04-30,Festival Seni Badung,Badung,harga_satuan,150000
+TK1036,2026-03-29,Ubud Writers Festival,Gianyar,harga_satuan,150000
+TK1037,2026-04-20,Festival Layang-Layang,Denpasar,harga_satuan,50000
+TK1038,2026-03-27,Sanur Village Festival,Denpasar,harga_satuan,50000
+TK1039,2026-04-10,Festival Layang-Layang,Denpasar,harga_satuan,75000
+TK1040,2026-08-01,Pesta Kesenian Bali,Denpasar,harga_satuan,250000
+TK1041,2026-06-03,Festival Layang-Layang,Denpasar,harga_satuan,75000
+TK1042,2026-03-17,Pesta Kesenian Bali,Denpasar,harga_satuan,75000
+TK1043,2026-05-17,Sanur Village Festival,Denpasar,harga_satuan,150000
+TK1044,2026-04-18,Festival Layang-Layang,Denpasar,harga_satuan,250000
+TK1045,2026-06-28,Festival Seni Badung,Badung,harga_satuan,50000
+TK1046,2026-07-28,Festival Seni Badung,Badung,harga_satuan,150000
+TK1047,2026-03-03,Ubud Writers Festival,Gianyar,harga_satuan,250000
+TK1048,2026-05-23,Festival Layang-Layang,Denpasar,harga_satuan,250000
+TK1049,2026-05-20,Sanur Village Festival,Denpasar,harga_satuan,75000
+TK1050,2026-08-26,Festival Layang-Layang,Denpasar,harga_satuan,250000
+TK1051,2026-05-05,Festival Seni Badung,Badung,harga_satuan,250000
+TK1052,2026-03-30,Sanur Village Festival,Denpasar,harga_satuan,50000
+TK1053,2026-04-05,Pesta Kesenian Bali,Denpasar,harga_satuan,250000
+TK1054,2026-05-25,Festival Layang-Layang,Denpasar,harga_satuan,250000
+TK1055,2026-06-16,Festival Layang-Layang,Denpasar,harga_satuan,250000
+TK1056,2026-04-28,Pesta Kesenian Bali,Denpasar,harga_satuan,250000
+TK1057,2026-05-18,Sanur Village Festival,Denpasar,harga_satuan,75000
+TK1058,2026-06-28,Pesta Kesenian Bali,Denpasar,harga_satuan,75000
+TK1059,2026-04-23,Festival Layang-Layang,Denpasar,harga_satuan,250000
+TK1060,2026-08-21,Ubud Writers Festival,Gianyar,harga_satuan,50000
+TK1061,2026-04-07,Pesta Kesenian Bali,Denpasar,harga_satuan,50000
+TK1062,2026-08-16,Ubud Writers Festival,Gianyar,harga_satuan,50000
+TK1063,2026-08-05,Festival Layang-Layang,Denpasar,harga_satuan,75000
+TK1064,2026-08-20,Sanur Village Festival,Denpasar,harga_satuan,50000
+TK1065,2026-07-22,Festival Seni Badung,Badung,harga_satuan,50000
+TK1066,2026-06-04,Ubud Writers Festival,Gianyar,harga_satuan,250000
+TK1067,2026-06-18,Festival Layang-Layang,Denpasar,harga_satuan,75000
+TK1068,2026-04-07,Festival Seni Badung,Badung,harga_satuan,250000
+TK1069,2026-05-02,Ubud Writers Festival,Gianyar,harga_satuan,50000
+TK1070,2026-05-23,Pesta Kesenian Bali,Denpasar,harga_satuan,50000
+TK1071,2026-08-18,Festival Layang-Layang,Denpasar,harga_satuan,250000
+TK1072,2026-07-22,Festival Layang-Layang,Denpasar,harga_satuan,250000
+TK1073,2026-06-10,Ubud Writers Festival,Gianyar,harga_satuan,50000
+TK1074,2026-06-16,Sanur Village Festival,Denpasar,harga_satuan,50000
+TK1075,2026-05-17,Festival Layang-Layang,Denpasar,harga_satuan,75000
+TK1076,2026-05-15,Festival Seni Badung,Badung,harga_satuan,150000
+TK1077,2026-08-10,Pesta Kesenian Bali,Denpasar,harga_satuan,250000
+TK1078,2026-03-01,Sanur Village Festival,Denpasar,harga_satuan,50000
+TK1079,2026-04-27,Ubud Writers Festival,Gianyar,harga_satuan,50000
+TK1080,2026-05-13,Ubud Writers Festival,Gianyar,harga_satuan,50000
+TK1081,2026-07-04,Pesta Kesenian Bali,Denpasar,harga_satuan,150000
+TK1082,2026-05-14,Sanur Village Festival,Denpasar,harga_satuan,150000
+TK1083,2026-04-26,Pesta Kesenian Bali,Denpasar,harga_satuan,150000
+TK1084,2026-03-15,Festival Seni Badung,Badung,harga_satuan,50000
+TK1085,2026-04-17,Sanur Village Festival,Denpasar,harga_satuan,250000
+TK1086,2026-03-20,Sanur Village Festival,Denpasar,harga_satuan,250000
+TK1087,2026-07-05,Ubud Writers Festival,Gianyar,harga_satuan,150000
+TK1088,2026-05-17,Festival Seni Badung,Badung,harga_satuan,250000
+TK1089,2026-04-11,Sanur Village Festival,Denpasar,harga_satuan,250000
+TK1090,2026-06-06,Festival Seni Badung,Badung,harga_satuan,50000
+TK1091,2026-05-28,Festival Layang-Layang,Denpasar,harga_satuan,250000
+TK1092,2026-05-25,Festival Seni Badung,Badung,harga_satuan,150000
+TK1093,2026-06-13,Festival Seni Badung,Badung,harga_satuan,150000
+TK1094,2026-06-21,Festival Layang-Layang,Denpasar,harga_satuan,50000
+TK1095,2026-04-04,Ubud Writers Festival,Gianyar,harga_satuan,75000
+TK1096,2026-03-28,Festival Layang-Layang,Denpasar,harga_satuan,75000
+TK1097,2026-07-10,Ubud Writers Festival,Gianyar,harga_satuan,50000
+TK1098,2026-08-23,Festival Seni Badung,Badung,harga_satuan,75000
+TK1099,2026-06-07,Ubud Writers Festival,Gianyar,harga_satuan,50000
+TK1100,2026-05-21,Pesta Kesenian Bali,Denpasar,harga_satuan,75000
+TK1101,2026-06-20,Pesta Kesenian Bali,Denpasar,harga_satuan,250000
+TK1102,2026-03-07,Sanur Village Festival,Denpasar,harga_satuan,150000
+TK1103,2026-05-06,Festival Layang-Layang,Denpasar,harga_satuan,75000
+TK1104,2026-05-04,Ubud Writers Festival,Gianyar,harga_satuan,150000
+TK1105,2026-05-15,Festival Seni Badung,Badung,harga_satuan,250000
+TK1106,2026-07-12,Ubud Writers Festival,Gianyar,harga_satuan,250000
+TK1107,2026-05-29,Sanur Village Festival,Denpasar,harga_satuan,75000
+TK1108,2026-08-02,Ubud Writers Festival,Gianyar,harga_satuan,75000
+TK1109,2026-05-24,Sanur Village Festival,Denpasar,harga_satuan,50000
+TK1110,2026-03-07,Pesta Kesenian Bali,Denpasar,harga_satuan,250000
+TK1111,2026-06-30,Festival Seni Badung,Badung,harga_satuan,75000
+TK1112,2026-07-22,Festival Seni Badung,Badung,harga_satuan,75000
+TK1113,2026-06-12,Festival Layang-Layang,Denpasar,harga_satuan,75000
+TK1114,2026-08-16,Sanur Village Festival,Denpasar,harga_satuan,50000
+TK1115,2026-05-14,Festival Layang-Layang,Denpasar,harga_satuan,50000
+TK1116,2026-07-22,Sanur Village Festival,Denpasar,harga_satuan,150000
+TK1117,2026-03-01,Festival Seni Badung,Badung,harga_satuan,75000
+TK1118,2026-03-08,Pesta Kesenian Bali,Denpasar,harga_satuan,75000
+TK1119,2026-07-21,Ubud Writers Festival,Gianyar,harga_satuan,250000
+TK1120,2026-08-05,Sanur Village Festival,Denpasar,harga_satuan,50000
+TK1121,2026-06-02,Festival Layang-Layang,Denpasar,harga_satuan,75000
+TK1122,2026-07-14,Festival Layang-Layang,Denpasar,harga_satuan,75000
+TK1123,2026-04-28,Festival Layang-Layang,Denpasar,harga_satuan,75000
+TK1124,2026-07-09,Festival Seni Badung,Badung,harga_satuan,50000
+TK1125,2026-05-29,Festival Seni Badung,Badung,harga_satuan,250000
+TK1126,2026-04-24,Festival Seni Badung,Badung,harga_satuan,75000
+TK1127,2026-03-17,Ubud Writers Festival,Gianyar,harga_satuan,50000
+TK1128,2026-04-01,Festival Layang-Layang,Denpasar,harga_satuan,150000
+TK1129,2026-08-10,Festival Layang-Layang,Denpasar,harga_satuan,150000
+TK1130,2026-05-19,Festival Layang-Layang,Denpasar,harga_satuan,150000
+TK1131,2026-08-26,Festival Layang-Layang,Denpasar,harga_satuan,250000
+TK1132,2026-05-03,Sanur Village Festival,Denpasar,harga_satuan,150000
+TK1133,2026-03-11,Sanur Village Festival,Denpasar,harga_satuan,75000
+TK1134,2026-04-16,Pesta Kesenian Bali,Denpasar,harga_satuan,75000
+TK1135,2026-05-04,Pesta Kesenian Bali,Denpasar,harga_satuan,150000
+TK1136,2026-07-05,Pesta Kesenian Bali,Denpasar,harga_satuan,250000
+TK1137,2026-07-10,Ubud Writers Festival,Gianyar,harga_satuan,150000
+TK1138,2026-07-11,Ubud Writers Festival,Gianyar,harga_satuan,150000
+TK1139,2026-04-26,Festival Seni Badung,Badung,harga_satuan,50000
+TK1140,2026-05-08,Ubud Writers Festival,Gianyar,harga_satuan,75000
+TK1141,2026-06-11,Ubud Writers Festival,Gianyar,harga_satuan,150000
+TK1142,2026-06-18,Pesta Kesenian Bali,Denpasar,harga_satuan,250000
+TK1143,2026-05-14,Pesta Kesenian Bali,Denpasar,harga_satuan,250000
+TK1144,2026-04-04,Festival Layang-Layang,Denpasar,harga_satuan,150000
+TK1145,2026-07-18,Ubud Writers Festival,Gianyar,harga_satuan,250000
+TK1146,2026-06-02,Festival Layang-Layang,Denpasar,harga_satuan,50000
+TK1147,2026-08-20,Pesta Kesenian Bali,Denpasar,harga_satuan,150000
+TK1148,2026-08-18,Festival Layang-Layang,Denpasar,harga_satuan,75000
+TK1149,2026-08-07,Ubud Writers Festival,Gianyar,harga_satuan,75000
+TK1000,2026-08-01,Festival Seni Badung,Badung,durasi_menit,229
+TK1001,2026-04-02,Festival Layang-Layang,Denpasar,durasi_menit,176
+TK1002,2026-03-05,Ubud Writers Festival,Gianyar,durasi_menit,131
+TK1003,2026-06-24,Pesta Kesenian Bali,Denpasar,durasi_menit,229
+TK1004,2026-05-05,Pesta Kesenian Bali,Denpasar,durasi_menit,122
+TK1005,2026-05-24,Festival Seni Badung,Badung,durasi_menit,235
+TK1006,2026-03-15,Ubud Writers Festival,Gianyar,durasi_menit,102
+TK1007,2026-05-06,Pesta Kesenian Bali,Denpasar,durasi_menit,100
+TK1008,2026-06-24,Pesta Kesenian Bali,Denpasar,durasi_menit,170
+TK1009,2026-05-03,Ubud Writers Festival,Gianyar,durasi_menit,227
+TK1010,2026-07-28,Festival Seni Badung,Badung,durasi_menit,60
+TK1011,2026-07-21,Ubud Writers Festival,Gianyar,durasi_menit,187
+TK1012,2026-07-05,Pesta Kesenian Bali,Denpasar,durasi_menit,125
+TK1013,2026-08-10,Festival Layang-Layang,Denpasar,durasi_menit,215
+TK1014,2026-07-08,Pesta Kesenian Bali,Denpasar,durasi_menit,197
+TK1015,2026-04-01,Sanur Village Festival,Denpasar,durasi_menit,77
+TK1016,2026-08-02,Pesta Kesenian Bali,Denpasar,durasi_menit,175
+TK1017,2026-06-26,Pesta Kesenian Bali,Denpasar,durasi_menit,235
+TK1018,2026-03-18,Ubud Writers Festival,Gianyar,durasi_menit,73
+TK1019,2026-04-23,Pesta Kesenian Bali,Denpasar,durasi_menit,191
+TK1020,2026-03-30,Festival Seni Badung,Badung,durasi_menit,66
+TK1021,2026-08-22,Festival Layang-Layang,Denpasar,durasi_menit,77
+TK1022,2026-07-10,Festival Seni Badung,Badung,durasi_menit,95
+TK1023,2026-08-13,Sanur Village Festival,Denpasar,durasi_menit,150
+TK1024,2026-04-20,Sanur Village Festival,Denpasar,durasi_menit,197
+TK1025,2026-06-23,Festival Layang-Layang,Denpasar,durasi_menit,66
+TK1026,2026-06-17,Sanur Village Festival,Denpasar,durasi_menit,52
+TK1027,2026-07-14,Sanur Village Festival,Denpasar,durasi_menit,186
+TK1028,2026-03-22,Sanur Village Festival,Denpasar,durasi_menit,108
+TK1029,2026-06-01,Festival Seni Badung,Badung,durasi_menit,161
+TK1030,2026-06-25,Ubud Writers Festival,Gianyar,durasi_menit,127
+TK1031,2026-07-27,Festival Seni Badung,Badung,durasi_menit,157
+TK1032,2026-06-27,Pesta Kesenian Bali,Denpasar,durasi_menit,109
+TK1033,2026-05-20,Pesta Kesenian Bali,Denpasar,durasi_menit,210
+TK1034,2026-05-22,Ubud Writers Festival,Gianyar,durasi_menit,67
+TK1035,2026-04-30,Festival Seni Badung,Badung,durasi_menit,195
+TK1036,2026-03-29,Ubud Writers Festival,Gianyar,durasi_menit,128
+TK1037,2026-04-20,Festival Layang-Layang,Denpasar,durasi_menit,62
+TK1038,2026-03-27,Sanur Village Festival,Denpasar,durasi_menit,220
+TK1039,2026-04-10,Festival Layang-Layang,Denpasar,durasi_menit,193
+TK1040,2026-08-01,Pesta Kesenian Bali,Denpasar,durasi_menit,75
+TK1041,2026-06-03,Festival Layang-Layang,Denpasar,durasi_menit,150
+TK1042,2026-03-17,Pesta Kesenian Bali,Denpasar,durasi_menit,75
+TK1043,2026-05-17,Sanur Village Festival,Denpasar,durasi_menit,81
+TK1044,2026-04-18,Festival Layang-Layang,Denpasar,durasi_menit,102
+TK1045,2026-06-28,Festival Seni Badung,Badung,durasi_menit,112
+TK1046,2026-07-28,Festival Seni Badung,Badung,durasi_menit,236
+TK1047,2026-03-03,Ubud Writers Festival,Gianyar,durasi_menit,144
+TK1048,2026-05-23,Festival Layang-Layang,Denpasar,durasi_menit,126
+TK1049,2026-05-20,Sanur Village Festival,Denpasar,durasi_menit,212
+TK1050,2026-08-26,Festival Layang-Layang,Denpasar,durasi_menit,52
+TK1051,2026-05-05,Festival Seni Badung,Badung,durasi_menit,216
+TK1052,2026-03-30,Sanur Village Festival,Denpasar,durasi_menit,52
+TK1053,2026-04-05,Pesta Kesenian Bali,Denpasar,durasi_menit,64
+TK1054,2026-05-25,Festival Layang-Layang,Denpasar,durasi_menit,51
+TK1055,2026-06-16,Festival Layang-Layang,Denpasar,durasi_menit,131
+TK1056,2026-04-28,Pesta Kesenian Bali,Denpasar,durasi_menit,235
+TK1057,2026-05-18,Sanur Village Festival,Denpasar,durasi_menit,209
+TK1058,2026-06-28,Pesta Kesenian Bali,Denpasar,durasi_menit,58
+TK1059,2026-04-23,Festival Layang-Layang,Denpasar,durasi_menit,162
+TK1060,2026-08-21,Ubud Writers Festival,Gianyar,durasi_menit,227
+TK1061,2026-04-07,Pesta Kesenian Bali,Denpasar,durasi_menit,211
+TK1062,2026-08-16,Ubud Writers Festival,Gianyar,durasi_menit,99
+TK1063,2026-08-05,Festival Layang-Layang,Denpasar,durasi_menit,161
+TK1064,2026-08-20,Sanur Village Festival,Denpasar,durasi_menit,113
+TK1065,2026-07-22,Festival Seni Badung,Badung,durasi_menit,88
+TK1066,2026-06-04,Ubud Writers Festival,Gianyar,durasi_menit,217
+TK1067,2026-06-18,Festival Layang-Layang,Denpasar,durasi_menit,143
+TK1068,2026-04-07,Festival Seni Badung,Badung,durasi_menit,137
+TK1069,2026-05-02,Ubud Writers Festival,Gianyar,durasi_menit,145
+TK1070,2026-05-23,Pesta Kesenian Bali,Denpasar,durasi_menit,86
+TK1071,2026-08-18,Festival Layang-Layang,Denpasar,durasi_menit,219
+TK1072,2026-07-22,Festival Layang-Layang,Denpasar,durasi_menit,161
+TK1073,2026-06-10,Ubud Writers Festival,Gianyar,durasi_menit,114
+TK1074,2026-06-16,Sanur Village Festival,Denpasar,durasi_menit,161
+TK1075,2026-05-17,Festival Layang-Layang,Denpasar,durasi_menit,90
+TK1076,2026-05-15,Festival Seni Badung,Badung,durasi_menit,139
+TK1077,2026-08-10,Pesta Kesenian Bali,Denpasar,durasi_menit,191
+TK1078,2026-03-01,Sanur Village Festival,Denpasar,durasi_menit,206
+TK1079,2026-04-27,Ubud Writers Festival,Gianyar,durasi_menit,126
+TK1080,2026-05-13,Ubud Writers Festival,Gianyar,durasi_menit,184
+TK1081,2026-07-04,Pesta Kesenian Bali,Denpasar,durasi_menit,139
+TK1082,2026-05-14,Sanur Village Festival,Denpasar,durasi_menit,60
+TK1083,2026-04-26,Pesta Kesenian Bali,Denpasar,durasi_menit,235
+TK1084,2026-03-15,Festival Seni Badung,Badung,durasi_menit,214
+TK1085,2026-04-17,Sanur Village Festival,Denpasar,durasi_menit,176
+TK1086,2026-03-20,Sanur Village Festival,Denpasar,durasi_menit,55
+TK1087,2026-07-05,Ubud Writers Festival,Gianyar,durasi_menit,176
+TK1088,2026-05-17,Festival Seni Badung,Badung,durasi_menit,91
+TK1089,2026-04-11,Sanur Village Festival,Denpasar,durasi_menit,227
+TK1090,2026-06-06,Festival Seni Badung,Badung,durasi_menit,62
+TK1091,2026-05-28,Festival Layang-Layang,Denpasar,durasi_menit,184
+TK1092,2026-05-25,Festival Seni Badung,Badung,durasi_menit,121
+TK1093,2026-06-13,Festival Seni Badung,Badung,durasi_menit,231
+TK1094,2026-06-21,Festival Layang-Layang,Denpasar,durasi_menit,197
+TK1095,2026-04-04,Ubud Writers Festival,Gianyar,durasi_menit,168
+TK1096,2026-03-28,Festival Layang-Layang,Denpasar,durasi_menit,146
+TK1097,2026-07-10,Ubud Writers Festival,Gianyar,durasi_menit,159
+TK1098,2026-08-23,Festival Seni Badung,Badung,durasi_menit,164
+TK1099,2026-06-07,Ubud Writers Festival,Gianyar,durasi_menit,100
+TK1100,2026-05-21,Pesta Kesenian Bali,Denpasar,durasi_menit,149
+TK1101,2026-06-20,Pesta Kesenian Bali,Denpasar,durasi_menit,90
+TK1102,2026-03-07,Sanur Village Festival,Denpasar,durasi_menit,98
+TK1103,2026-05-06,Festival Layang-Layang,Denpasar,durasi_menit,148
+TK1104,2026-05-04,Ubud Writers Festival,Gianyar,durasi_menit,168
+TK1105,2026-05-15,Festival Seni Badung,Badung,durasi_menit,56
+TK1106,2026-07-12,Ubud Writers Festival,Gianyar,durasi_menit,236
+TK1107,2026-05-29,Sanur Village Festival,Denpasar,durasi_menit,77
+TK1108,2026-08-02,Ubud Writers Festival,Gianyar,durasi_menit,152
+TK1109,2026-05-24,Sanur Village Festival,Denpasar,durasi_menit,183
+TK1110,2026-03-07,Pesta Kesenian Bali,Denpasar,durasi_menit,97
+TK1111,2026-06-30,Festival Seni Badung,Badung,durasi_menit,177
+TK1112,2026-07-22,Festival Seni Badung,Badung,durasi_menit,143
+TK1113,2026-06-12,Festival Layang-Layang,Denpasar,durasi_menit,50
+TK1114,2026-08-16,Sanur Village Festival,Denpasar,durasi_menit,214
+TK1115,2026-05-14,Festival Layang-Layang,Denpasar,durasi_menit,76
+TK1116,2026-07-22,Sanur Village Festival,Denpasar,durasi_menit,68
+TK1117,2026-03-01,Festival Seni Badung,Badung,durasi_menit,165
+TK1118,2026-03-08,Pesta Kesenian Bali,Denpasar,durasi_menit,82
+TK1119,2026-07-21,Ubud Writers Festival,Gianyar,durasi_menit,124
+TK1120,2026-08-05,Sanur Village Festival,Denpasar,durasi_menit,51
+TK1121,2026-06-02,Festival Layang-Layang,Denpasar,durasi_menit,159
+TK1122,2026-07-14,Festival Layang-Layang,Denpasar,durasi_menit,215
+TK1123,2026-04-28,Festival Layang-Layang,Denpasar,durasi_menit,70
+TK1124,2026-07-09,Festival Seni Badung,Badung,durasi_menit,156
+TK1125,2026-05-29,Festival Seni Badung,Badung,durasi_menit,213
+TK1126,2026-04-24,Festival Seni Badung,Badung,durasi_menit,86
+TK1127,2026-03-17,Ubud Writers Festival,Gianyar,durasi_menit,95
+TK1128,2026-04-01,Festival Layang-Layang,Denpasar,durasi_menit,134
+TK1129,2026-08-10,Festival Layang-Layang,Denpasar,durasi_menit,118
+TK1130,2026-05-19,Festival Layang-Layang,Denpasar,durasi_menit,61
+TK1131,2026-08-26,Festival Layang-Layang,Denpasar,durasi_menit,132
+TK1132,2026-05-03,Sanur Village Festival,Denpasar,durasi_menit,223
+TK1133,2026-03-11,Sanur Village Festival,Denpasar,durasi_menit,160
+TK1134,2026-04-16,Pesta Kesenian Bali,Denpasar,durasi_menit,107
+TK1135,2026-05-04,Pesta Kesenian Bali,Denpasar,durasi_menit,236
+TK1136,2026-07-05,Pesta Kesenian Bali,Denpasar,durasi_menit,62
+TK1137,2026-07-10,Ubud Writers Festival,Gianyar,durasi_menit,85
+TK1138,2026-07-11,Ubud Writers Festival,Gianyar,durasi_menit,237
+TK1139,2026-04-26,Festival Seni Badung,Badung,durasi_menit,76
+TK1140,2026-05-08,Ubud Writers Festival,Gianyar,durasi_menit,203
+TK1141,2026-06-11,Ubud Writers Festival,Gianyar,durasi_menit,73
+TK1142,2026-06-18,Pesta Kesenian Bali,Denpasar,durasi_menit,88
+TK1143,2026-05-14,Pesta Kesenian Bali,Denpasar,durasi_menit,196
+TK1144,2026-04-04,Festival Layang-Layang,Denpasar,durasi_menit,172
+TK1145,2026-07-18,Ubud Writers Festival,Gianyar,durasi_menit,119
+TK1146,2026-06-02,Festival Layang-Layang,Denpasar,durasi_menit,97
+TK1147,2026-08-20,Pesta Kesenian Bali,Denpasar,durasi_menit,225
+TK1148,2026-08-18,Festival Layang-Layang,Denpasar,durasi_menit,135
+TK1149,2026-08-07,Ubud Writers Festival,Gianyar,durasi_menit,57
