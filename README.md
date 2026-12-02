@@ -176,9 +176,3 @@ Proses yang dilakukan:
 - Menghapus karakter khusus
 - Menghilangkan spasi berlebih
 
-### Contoh
-
-**Sebelum:**
-
-```text
-Pertunjukannya KEREN!!! wajib nonton lagi.
