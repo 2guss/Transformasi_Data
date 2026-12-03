@@ -20,6 +20,34 @@ pembersihan, feature engineering, reshape data, scaling, dan visualisasi.
 
 ---
 
+## Struktur Folder
+
+Latihan_Transformasi_Data/
+│
+├── data/
+│   ├── interim/
+│   │   └── event_budaya_bersih.csv
+│   │
+│   └── processed/
+│       ├── event_transformed.csv
+│       ├── event_long.csv
+│       └── event_wide.csv
+│
+├── docs/
+│   ├── mapping_kategori.json
+│   ├── scaler_params.json
+│   └── catatan_transformasi.json
+│
+├── notebooks/
+│   └── Pertemuan_9_Transformasi_Data_Event_Budaya.ipynb
+│
+├── reports/
+│   └── figures/
+│       ├── tren_pendapatan_ma7.png
+│       └── perbandingan_scaling.png
+│
+└── README.md
+
 ## 📊 Dataset
 
 Dataset yang digunakan adalah:
